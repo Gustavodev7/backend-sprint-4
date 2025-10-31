@@ -1,0 +1,12 @@
+com/desafiodt/backend/controller/AuthController.class
+com/desafiodt/backend/DesafioDtBackendApplication.class
+com/desafiodt/backend/security/JwtAuthFilter.class
+com/desafiodt/backend/user/UserEntity.class
+com/desafiodt/backend/repository/ReadingRepository.class
+com/desafiodt/backend/security/SecurityConfig.class
+com/desafiodt/backend/user/UserRepository.class
+com/desafiodt/backend/model/Reading.class
+com/desafiodt/backend/config/GlobalCorsConfig.class
+com/desafiodt/backend/security/jwt/JwtUtil.class
+com/desafiodt/backend/controller/TestController.class
+com/desafiodt/backend/controller/ReadingController.class

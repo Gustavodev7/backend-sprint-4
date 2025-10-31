@@ -1,0 +1,12 @@
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/controller/ReadingController.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/security/SecurityConfig.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/user/UserEntity.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/controller/AuthController.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/security/jwt/JwtUtil.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/DesafioDtBackendApplication.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/config/GlobalCorsConfig.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/model/Reading.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/security/JwtAuthFilter.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/user/UserRepository.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/controller/TestController.java
+/Users/gustavo/Downloads/desafio-dt-backend-sprint4/src/main/java/com/desafiodt/backend/repository/ReadingRepository.java
