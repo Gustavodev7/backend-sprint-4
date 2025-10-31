@@ -57,8 +57,8 @@ curl http://localhost:8080/api/readings       -H "Authorization: Bearer SEU_TOKE
 
 ## Equipe / RMs
 - Gustavo Sanc – RM 550311
-- Lucas Magalhães – RM (preencher)
-- Guilherme Bolina – RM (preencher)
+- Lucas Magalhães – RM 98756
+- Guilherme Bolina – RM 550339
 
 ## Próximos passos sugeridos
 - Roles (ADMIN vs VIEWER)
